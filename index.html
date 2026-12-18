@@ -1,0 +1,299 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Себя или не себя: тренажёр</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Тренажёр BezUchebnika: 36 фраз с «себя» и «-ся». Когда в английском нужно myself, а когда хватает глагола.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@700;800;900&family=Golos+Text:wght@400;500;600&display=swap">
+<style>
+/* Layout: как прошлые тренажёры BezUchebnika. Шапка и схема на тёмном, одна карточка-флешкарта на светлом этаже, финал голубой. Единственная тёмная тема бренда. */
+:root{
+  --bg:#111111; --surface:#1A1B1E; --surface-2:#232529; --line:#34373D;
+  --fg:#F2F0EC; --muted:#9A978F; --accent:#85B7EB; --accent-ink:#111111;
+  --btn-bg:#85B7EB; --btn-fg:#111111;
+  --display:'Fira Sans Extra Condensed','Arial Narrow',Arial,sans-serif;
+  --body:'Golos Text',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:#111111}
+.in{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.lbl{font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.d{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:1;letter-spacing:.005em}
+h1,h2,h3{margin:0;text-wrap:balance}
+p{margin:0}
+.hl{color:var(--accent)}
+.brand{text-transform:none}
+button{font:inherit;border-radius:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.floor{background:var(--bg);color:var(--fg);padding-block:48px 64px;scroll-margin-top:60px}
+.floor .in{display:grid;gap:22px}
+.floor .in>*{min-width:0}
+.light{--bg:#ECE9E2;--surface:#FFFFFF;--surface-2:#E0DCD3;--line:#C9C4B8;--fg:#141414;--muted:#6A675F;--accent:#2F6EAD;--accent-ink:#FFFFFF;--btn-bg:#141414;--btn-fg:#F2F0EC;color-scheme:light}
+.fhead{display:grid;gap:8px}
+.fhead h2{font-size:clamp(44px,11vw,72px)}
+.fhead p{color:var(--muted);max-width:32em}
+
+/* шапка */
+.top{display:flex;justify-content:flex-end;padding-top:24px}
+.toplink{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;font-size:14px}
+.toplink:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding-block:28px 40px;display:grid;gap:20px}
+.hero>*{min-width:0}
+.hero h1{font-size:clamp(56px,15vw,120px);font-weight:900}
+.hero h1 .l2{display:block;text-transform:none}
+.lead{font-size:19px;max-width:30em}
+.vid{display:grid;gap:10px;text-decoration:none;background:#ECE9E2;color:#141414;padding:20px 18px}
+.vid .lbl{color:#2F6EAD}
+.vid .vt{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(28px,7.5vw,38px);line-height:1.05}
+.vid .vgo{justify-self:start;background:#111111;color:#85B7EB;font-weight:600;font-size:15px;padding:10px 16px;margin-top:4px}
+
+/* навигация */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#111111;border-bottom:1px solid #34373D}
+.nav .in{display:flex;gap:6px;padding-block:10px;overflow-x:auto;scrollbar-width:none}
+.nav a{flex:none;font-family:var(--display);font-weight:800;font-size:20px;text-decoration:none;color:#F2F0EC;border:1.5px solid #34373D;height:40px;display:grid;place-items:center;padding:0 14px;text-transform:uppercase}
+.nav a:hover{border-color:#85B7EB;color:#85B7EB}
+
+/* схема: три локомотива */
+.q{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(34px,9vw,52px);line-height:1}
+.locos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.loco{background:var(--surface);padding:16px 14px 18px;display:grid;gap:8px;align-content:start;border-top:4px solid var(--accent);min-width:0}
+.loco b{font-family:var(--display);font-weight:900;font-size:clamp(40px,10vw,56px);line-height:.9;color:var(--accent);text-transform:uppercase}
+.loco .when{font-size:15px;font-weight:600}
+.loco ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;border-top:1px solid var(--line);padding-top:10px}
+.loco li{display:grid;gap:0}
+.loco li span{font-size:14px;color:var(--fg)}
+.loco li .en{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:20px;line-height:1.1;color:var(--fg)}
+.loco li .en i{font-style:normal;color:var(--accent)}
+.hero h1 .sl{color:#F2F0EC;font-weight:700;margin:0 .08em}
+.vid[aria-disabled="true"]{cursor:default}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair>div{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:2px;min-width:0}
+.pair span{font-size:15px;color:var(--fg)}
+.pair .en{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:24px;line-height:1.1;color:var(--fg)}
+.pair .en i{font-style:normal;color:var(--accent)}
+.cta .go{justify-self:start;display:inline-flex;background:#111111;color:#85B7EB;font-family:var(--display);font-weight:800;font-size:24px;text-transform:uppercase;text-decoration:none;padding:14px 24px}
+.cta .go:hover{color:#F2F0EC}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px}
+.facts span{font-family:var(--display);font-weight:800;font-size:22px;text-transform:uppercase;display:flex;align-items:baseline;gap:6px}
+.facts b{font-size:32px;font-weight:900}
+@media (max-width:560px){.locos{grid-template-columns:1fr}.loco{grid-template-columns:auto 1fr;column-gap:14px}.loco b{grid-row:span 2}.loco ul{grid-column:1/-1}}
+
+/* тренажёр */
+.card{background:var(--surface);padding:22px 18px 24px;display:grid;gap:18px;min-height:360px;align-content:start}
+.card>*{min-width:0}
+.qtop{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.bar{height:6px;background:var(--surface-2)}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s}
+.ctx{font-size:15px;color:var(--muted)}
+.ru{font-family:var(--display);font-weight:800;font-size:clamp(36px,9.5vw,54px);line-height:1.04;text-transform:uppercase}
+.ans{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:16px}
+.en-big{display:flex;gap:12px;align-items:flex-start}
+.en-big .t{flex:1;min-width:0;font-family:var(--display);font-weight:800;font-size:clamp(34px,9vw,50px);line-height:1.04;text-transform:uppercase}
+.en-big .t i{font-style:normal;color:var(--accent)}
+.alt{font-size:16px;color:var(--muted)}
+.alt b{color:var(--fg);font-weight:600}
+.note{background:var(--surface-2);padding:12px 14px;font-size:16px;line-height:1.5}
+.note b{font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{font-weight:600;font-size:17px;padding:13px 20px;cursor:pointer;border:1.5px solid var(--fg);background:transparent;color:var(--fg)}
+.btn.primary{background:var(--btn-bg);border-color:var(--btn-bg);color:var(--btn-fg)}
+.btn.blue{background:#85B7EB;border-color:#85B7EB;color:#111111}
+.self{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.self .btn{padding:15px 10px}
+.ask{font-size:15px;color:var(--muted)}
+.say{width:44px;height:44px;flex:none;border:1.5px solid var(--line);background:transparent;color:var(--fg);display:grid;place-items:center;cursor:pointer;padding:0;margin-top:2px}
+.say:hover,.say.on{border-color:var(--accent);color:var(--accent)}
+.say svg{width:18px;height:18px}
+.score{font-family:var(--display);font-weight:900;font-size:clamp(64px,18vw,110px);line-height:.9}
+.score span{color:var(--accent)}
+.misses{display:grid;border-top:1px solid var(--line)}
+.misses div{display:grid;gap:1px;padding:10px 0;border-bottom:1px solid var(--line)}
+.misses b{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:21px;line-height:1.1}
+.misses b i{font-style:normal;color:var(--accent)}
+.misses span{font-size:14px;color:var(--muted)}
+.link{background:none;border:0;padding:0;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:14px}
+@media (prefers-reduced-motion:no-preference){.ans{animation:rise .3s cubic-bezier(.2,.7,.3,1) both}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
+
+/* финал */
+.cta{background:#85B7EB;color:#111111;padding-block:52px 60px}
+.cta .in{display:grid;gap:14px}
+.cta h3{font-size:clamp(38px,10vw,56px)}
+.cta p{max-width:32em}
+.cta a{color:inherit;font-weight:600}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+/* уточнения, варианты и переводы основным цветом, не серым */
+.ctx,.alt,.misses span,.ask,.fhead p{color:var(--fg)}
+.pair>div{align-content:start}
+.heard{font-size:18px;font-weight:600;background:var(--surface-2);padding:10px 14px}
+.note s{font-weight:600;text-decoration-thickness:2px;text-decoration-color:var(--accent)}
+</style>
+
+<div id="app">
+  <div class="in">
+    <div class="top"><a class="toplink" href="https://t.me/BezUchebnika" target="_blank" rel="noopener">BezUchebnika</a></div>
+    <header class="hero">
+      <span class="lbl" style="color:#F2F0EC">Тренажёр</span>
+      <h1 class="d">Себя или <span class="hl">не себя</span></h1>
+      <p class="lead">Видите русскую фразу с «себя» или «-ся», говорите её вслух по-английски, открываете ответ и честно проверяете себя. Вариантов всего три: просто глагол, I'm или myself.</p>
+      <a class="vid" data-video href="#" target="_blank" rel="noopener">
+        <span class="lbl">Сначала посмотрите видео</span>
+        <span class="vt">Себя</span>
+        <span style="font-size:15px;line-height:1.5;color:#141414">Почему I feel myself good звучит странно и когда английскому всё-таки нужно myself.</span>
+        <span class="vgo">Смотреть на YouTube</span>
+      </a>
+    </header>
+  </div>
+
+  <nav class="nav" aria-label="Разделы"><div class="in"><a href="#train">Тренажёр</a><a href="#rule">Схема</a></div></nav>
+
+  <section class="floor light" id="train">
+    <div class="in">
+      <div class="fhead"><h2 class="d">Тренажёр</h2><p><span id="cnt">36</span> фраз на каждый день вперемешку. Голубым в ответе выделено главное: просто глагол, am/was или myself. Прогресс сохраняется в этом браузере, можно закрыть и вернуться.</p></div>
+      <div class="card" id="quiz" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="floor" id="rule">
+    <div class="in">
+      <div class="fhead"><h2 class="d">Схема</h2><p style="color:var(--fg)">По-русски «себя» и «-ся» звучат постоянно, по-английски «себя» нужно редко. Перед фразой спросите себя:</p></div>
+      <div class="q">Нужно ли <span class="hl">«себя»</span>?</div>
+      <div class="locos">
+        <div class="loco"><b>Глагол</b><span class="when">То, что человек обычно делает с собой сам, и то, что случается с вещами. Просто глагол, без myself. Самый частый вариант.</span>
+          <ul><li><span class="en">I <i>shaved</i></span><span>Я побрился</span></li><li><span class="en">The door <i>opened</i></span><span>Дверь открылась</span></li></ul></div>
+        <div class="loco"><b>I'm</b><span class="when">Страх, злость, гордость, интерес: это состояние. Нужно am, в прошлом was.</span>
+          <ul><li><span class="en"><i>I'm</i> afraid</span><span>Я боюсь</span></li><li><span class="en">I <i>was</i> wrong</span><span>Я ошибся</span></li></ul></div>
+        <div class="loco"><b>Myself</b><span class="when">Действие обычно направлено на других, а досталось вам.</span>
+          <ul><li><span class="en">I cut <i>myself</i></span><span>Я порезался</span></li><li><span class="en">Help <i>yourself</i></span><span>Угощайтесь</span></li></ul></div>
+      </div>
+      <div class="pair">
+        <div><span class="en">I <i>feel</i> good</span><span>Я хорошо себя чувствую. Никакого myself.</span></div>
+        <div><span class="en">Make <i>yourself</i> at home</span><span>Чувствуйте себя как дома. Здесь yourself нужно.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="in">
+      <h3 class="d">Экспресс-диагностика</h3>
+      <p>«Себя» это только одна тема из основы. Проверьте остальные: вставьте пропущенные слова в короткую историю о поездке и узнайте, какие темы у вас работают, какие шатаются, а где дыра.</p>
+      <div class="facts"><span><b>4</b> минуты</span><span><b>10</b> тем</span><span><b>20</b> фраз</span></div>
+      <a class="go" data-diag href="#" target="_blank" rel="noopener">Пройти диагностику</a>
+    </div>
+  </section>
+</div>
+
+<script>
+/* Ссылка на видео: вставить, когда ролик выйдет. Пока пусто, на кнопке написано «Скоро на YouTube». */
+const VIDEO='';
+
+/* [русская фраза, уточнение, ответ ([...] голубым), можно и так, частая ошибка (зачёркнута), пояснение]
+   Уточнение с «Вам говорят» встаёт над фразой. */
+const Q=[
+ ['Я хорошо себя чувствую.','',"I [feel] good.","I feel fine.","I feel myself good.","Звучит так, будто вы себя ощупываете. «Себя» здесь не нужно."],
+ ['Я побрился.','',"I [shaved].",'',"I shaved myself.","Если вы не парикмахер, и так понятно, кого вы побрили."],
+ ['Я оделся (оделась).','',"I [got dressed].",'',"I dressed myself.","Так говорят про ребёнка, который впервые оделся сам."],
+ ['Расслабься.','',"[Relax].",'',"Relax yourself.","Расслабляются всегда сами, «себя» не нужно."],
+ ['Сосредоточься.','',"[Focus].","Concentrate.",'',''],
+ ['Я чувствую себя лучше.','',"I [feel] better.",'',"I feel myself better.","Feel и так значит «чувствовать себя»."],
+ ['Мы встретились.','',"We [met].","We met up.",'',"Met up говорят, когда встретились с друзьями по договорённости."],
+ ['Успокойся.','',"[Calm down].",'','',''],
+ ['Я переоделся (переоделась).','',"I [changed] my clothes.","I changed clothes. I got changed.",'',''],
+ ['Мы познакомились в Лондоне.','',"We [met] in London.",'',"We got acquainted in London.","Звучит книжно. «Познакомиться» в жизни это просто meet."],
+ ['Он женился.','',"He [got married].",'','',''],
+ ['Мы поссорились.','',"We [had a fight].","We argued. We had an argument.",'',''],
+ ['Дверь открылась.','',"The door [opened].",'',"The door opened itself.","По-русски «открыл» и «открылась» разные слова, по-английски одно: opened."],
+ ['Магазин закрывается в девять.','',"The store [closes] at nine.","The shop closes at nine.",'',''],
+ ['У меня сломался телефон.','',"My phone [broke].",'','',"Если сел аккумулятор, скажут My phone died."],
+ ['Фильм начинается в восемь.','',"The movie [starts] at eight.","The movie begins at eight.",'',''],
+ ['Урок закончился.','',"Class [is over].","The lesson is over.",'',''],
+ ['Стакан разбился.','',"The glass [broke].",'','',''],
+ ['Цены поднялись.','',"Prices [went up].","Prices have gone up.",'',''],
+ ['Я боюсь собак.','',"[I'm] afraid of dogs.","I'm scared of dogs.","I afraid of dogs.","Страх по-английски это состояние, нужно am."],
+ ['Я злюсь.','',"[I'm] angry.","I'm mad.",'',''],
+ ['Я беспокоюсь о тебе.','',"[I'm] worried about you.",'','',''],
+ ['Я горжусь тобой.','',"[I'm] proud of you.",'','',''],
+ ['Я ошибся (ошиблась).','',"I [was] wrong.","I made a mistake.",'',"По-русски это действие, а по-английски вы просто были неправы."],
+ ['Я удивился (удивилась).','',"I [was] surprised.",'','',''],
+ ['Я интересуюсь историей.','',"[I'm] interested in history.",'',"I interest in history.","Интерес это состояние: I'm interested."],
+ ['Я заблудился (заблудилась).','',"I [got lost].","I'm lost.",'',"I'm lost говорят, когда вы прямо сейчас не знаете, где вы."],
+ ['Я порезался (порезалась).','',"I cut [myself].",'','',"Режут обычно хлеб, а тут попало по вам."],
+ ['Я обжёгся (обожглась).','',"I burned [myself].","I burnt myself.",'',''],
+ ['Разрешите представиться.','',"Let me introduce [myself].",'','',"Обычно мы представляем кого-то другого."],
+ ['Угощайтесь.','',"Help [yourself].",'','',"Если гостей несколько: help yourselves."],
+ ['Я порезался, когда брился.','',"I cut [myself] shaving.","I cut myself while shaving.","I cut myself shaving myself.","Бриться дело обычное, а порезаться никто не планировал. Myself одно."],
+ ['Я ушибся (ушиблась).','',"I hurt [myself].",'','',''],
+ ['Береги себя.','',"Take care of [yourself].","Take care.",'',''],
+ ['Не вини себя.','',"Don't blame [yourself].",'','',''],
+ ['Чувствуйте себя как дома.','',"Make [yourself] at home.",'',"Feel yourself at home.","Здесь не feel, а make. Если гостей несколько: make yourselves at home."]
+];
+
+const KEY='bz-sebya-v1';
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&Array.isArray(s.order)&&s.order.every(i=>Q[i]))return s}catch(e){}return null}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+
+const plain=s=>s.replace(/[\[\]]/g,'');
+const mark=s=>s.replace(/\[([^\]]+)\]/g,'<i>$1</i>');
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+
+
+let st=load();
+function start(list){st={order:shuffle(list||Q.map((_,i)=>i)),qi:0,score:0,misses:[],open:false};save();render()}
+const box=document.getElementById('quiz');
+
+function render(){
+  if(st.qi>=st.order.length) return result();
+  const i=st.order[st.qi],q=Q[i],n=st.order.length,heard=q[1].startsWith('Вам говорят');
+  box.innerHTML=`<div class="qtop"><span class="lbl">${st.qi+1} из ${n}</span><span class="lbl">Верно: ${st.score}</span></div>
+    <div class="bar"><i style="width:${st.qi/n*100}%"></i></div>
+    <span class="ask">Скажите вслух по-английски</span>
+    ${heard?`<span class="heard">${q[1]}</span>`:''}
+    <div class="ru">${q[0]}</div>
+    ${q[1]&&!heard?`<span class="ctx">${q[1]}</span>`:''}
+    <div id="slot"></div>`;
+  const slot=box.querySelector('#slot');
+  if(!st.open){
+    slot.innerHTML=`<button class="btn primary" id="show">Показать ответ</button>`;
+    const b=slot.querySelector('#show');b.onclick=()=>{st.open=true;save();render();toCard()};
+  }else{
+    slot.innerHTML=`<div class="ans">
+      <div class="en-big"><span class="t">${mark(q[2])}</span></div>
+      ${q[3]?`<span class="alt">Можно и так: <b>${q[3]}</b></span>`:''}
+      ${q[4]||q[5]?`<p class="note">${q[4]?`<s>${q[4]}</s><br>`:''}${q[5]}</p>`:''}
+      <span class="ask">Вы сказали так же?</span>
+      <div class="self"><button class="btn blue" id="yes">Верно</button><button class="btn" id="no">Не совсем</button></div>
+    </div>`;
+    slot.querySelector('#yes').onclick=()=>next(true);
+    slot.querySelector('#no').onclick=()=>next(false);
+  }
+}
+/* Карточка встаёт под липкое меню: описание над ней читается один раз, дальше видна только фраза и кнопки */
+function toCard(){try{const nav=document.querySelector(".nav");const off=(nav?nav.getBoundingClientRect().height:0)+8;const y=box.getBoundingClientRect().top+window.scrollY-off;const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;window.scrollTo({top:Math.max(0,y),behavior:rm?"auto":"smooth"})}catch(e){}}
+function next(ok){const i=st.order[st.qi];if(ok)st.score++;else st.misses.push(i);st.qi++;st.open=false;save();render();
+  toCard()}
+
+function result(){
+  const n=st.order.length,s=st.score,m=st.misses;
+  box.innerHTML=`<span class="lbl">Результат</span>
+    <div class="score">${s}<span>/${n}</span></div>
+    <p>${s===n?'Все фразы с первого раза. Лишнего «себя» у вас нет.':s>=n*.8?'Отличный результат. Повторите фразы, где было «не совсем».':'Повторите фразы ниже и пройдите их ещё раз. Через пару кругов они начнут выскакивать сами.'}</p>
+    ${m.length?`<div class="misses">${m.map(i=>`<div><b>${mark(Q[i][2])}</b><span>${Q[i][0]}</span></div>`).join('')}</div>`:''}
+    <div class="row">${m.length?'<button class="btn primary" id="rep">Повторить мои ошибки</button>':''}<button class="btn${m.length?'':' primary'}" id="again">Пройти заново</button></div>`;
+  const mm=m.slice();const r=box.querySelector('#rep');if(r)r.onclick=()=>{start(mm);toCard()};
+  box.querySelector('#again').onclick=()=>{start();toCard()};
+}
+
+/* Экспресс-диагностика */
+const DIAG='https://bezuchebnika.github.io/express-diagnostika/?utm_source=trenazher-sebya';
+document.querySelectorAll('[data-video]').forEach(a=>{if(VIDEO){a.href=VIDEO}else{a.querySelector('.vgo').textContent='Скоро на YouTube';a.setAttribute('aria-disabled','true');a.addEventListener('click',e=>e.preventDefault())}});
+document.querySelectorAll('[data-diag]').forEach(a=>{a.href=DIAG});
+/* Меню: прокрутка к разделу */
+document.querySelectorAll(".nav a").forEach(a=>a.addEventListener("click",e=>{const t=document.getElementById(a.getAttribute("href").slice(1));if(!t)return;e.preventDefault();const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-60,behavior:rm?"auto":"smooth"})}));
+document.getElementById('cnt').textContent=Q.length;
+if(st) render(); else start();
+</script>
+<script data-goatcounter="https://bezuchebnika.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
